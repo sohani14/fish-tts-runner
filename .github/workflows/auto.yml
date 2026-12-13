@@ -1,0 +1,59 @@
+name: Auto TTS
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read inbox
+        id: pick
+        run: |
+          python3 - <<'PY'
+          import csv, io, hashlib, os, urllib.request
+          url = "https://docs.google.com/spreadsheets/d/1KH8baVWWKd0AJZ1CVDd8kn3kr9oNrCbBw3pPWQLR7Dk/gviz/tq?tqx=out:csv&sheet=Sheet1"
+          raw = urllib.request.urlopen(url, timeout=30).read().decode("utf-8")
+          rows = [r for r in csv.DictReader(io.StringIO(raw)) if (r.get("text") or "").strip()]
+          if not rows:
+              print("empty inbox"); raise SystemExit(0)
+          r = rows[-1]
+          text = r["text"].strip()
+          voice = (r.get("voice") or "").strip()
+          model = (r.get("model") or "s3-pro-free").strip() or "s3-pro-free"
+          h = hashlib.sha1((text+"|"+voice+"|"+model).encode()).hexdigest()[:12]
+          open("job_text","w").write(text)
+          open("job_voice","w").write(voice)
+          open("job_model","w").write(model)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("hash=%s\nchars=%d\n" % (h, len(text)))
+          print("job", h, len(text), "chars")
+          PY
+      - name: Already done?
+        id: cache
+        if: steps.pick.outputs.hash != ''
+        uses: actions/cache@v4
+        with:
+          path: .done
+          key: tts-${{ steps.pick.outputs.hash }}
+      - name: Generate
+        if: steps.pick.outputs.hash != '' && steps.cache.outputs.cache-hit != 'true'
+        env:
+          K: ${{ secrets.FISH_API_KEY }}
+        run: |
+          jq -n --arg t "$(cat job_text)" --arg v "$(cat job_voice)" \
+            '{text:$t,format:"mp3",normalize:true}+(if $v!="" then {reference_id:$v} else {} end)' > b.json
+          curl -sS -f -X POST https://api.fish.audio/v1/tts \
+            -H "Authorization: Bearer $K" \
+            -H "Content-Type: application/json" \
+            -H "model: $(cat job_model)" \
+            --data-binary @b.json -o v.mp3 -w "HTTP %{http_code} %{size_download}\n"
+          test -s v.mp3
+          touch .done
+      - name: Upload
+        if: steps.pick.outputs.hash != '' && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ steps.pick.outputs.hash }}
+          path: v.mp3
+          if-no-files-found: error
