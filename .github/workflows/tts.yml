@@ -1,0 +1,40 @@
+name: Fish TTS
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Text to speak (Hindi or English)"
+        required: true
+        default: "नमस्ते, यह आवाज़ फिश ऑडियो से बनी है।"
+      voice:
+        description: "Voice reference_id (blank = default)"
+        required: false
+        default: ""
+      model:
+        description: "Model"
+        required: true
+        default: "s3-pro-free"
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate voiceover
+        env:
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+          TEXT: ${{ inputs.text }}
+          VOICE: ${{ inputs.voice }}
+          MODEL: ${{ inputs.model }}
+        run: |
+          jq -n --arg t "$TEXT" --arg v "$VOICE" \
+            '{text:$t,format:"mp3",normalize:true}+(if $v!="" then {reference_id:$v} else {} end)' > body.json
+          curl -sS -f -X POST https://api.fish.audio/v1/tts \
+            -H "Authorization: Bearer $FISH_API_KEY" \
+            -H "Content-Type: application/json" \
+            -H "model: $MODEL" \
+            --data-binary @body.json \
+            -o voiceover.mp3 -w "HTTP %{http_code}  %{size_download} bytes\n"
+          test -s voiceover.mp3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voiceover
+          path: voiceover.mp3
