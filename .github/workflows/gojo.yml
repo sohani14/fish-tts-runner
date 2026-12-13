@@ -1,0 +1,17 @@
+name: G
+on: push
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          K: ${{ secrets.FISH_API_KEY }}
+          T: "[confident] सुनो। तुम कमज़ोर नहीं हो — तुमने बस अभी तक खुद पर भरोसा नहीं किया। जो लोग तुम्हें रोकते हैं, वो तुम्हारी मंज़िल तक देख ही नहीं सकते। तो आज उठो, और वो कर दिखाओ जो कल नामुमकिन लगता था। याद रखना — जब तुम खुद पर भरोसा करते हो, तो दुनिया का कोई नियम तुम्हें नहीं रोक सकता।"
+        run: |
+          jq -n --arg t "$T" '{text:$t,format:"mp3",reference_id:"b79b6174191548d08af0fb6bf0396127"}' > b.json
+          curl -sS -f -X POST https://api.fish.audio/v1/tts -H "Authorization: Bearer $K" -H "Content-Type: application/json" -H "model: s3-pro-free" --data-binary @b.json -o v.mp3 -w "HTTP %{http_code} %{size_download}\n"
+          test -s v.mp3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v
+          path: v.mp3
