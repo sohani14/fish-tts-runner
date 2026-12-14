@@ -1,0 +1,115 @@
+name: Clone Voice
+# Creates a NEW fish.audio voice model from audio samples committed in samples/,
+# prints the new voice id, waits for training, then speaks a test line in it.
+#
+# Setup, once:
+#   1. Add this file at  .github/workflows/clone.yml
+#   2. Add your reference audio at  samples/voice.wav   (10 s minimum, 30-60 s ideal,
+#      one speaker, no music under it)
+#   3. The FISH_API_KEY secret is already in this repo - nothing to add.
+# Run: Actions -> Clone Voice -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Name for the cloned voice"
+        required: true
+        default: "kahaani-voice"
+      transcript:
+        description: "Exact words spoken in the sample (blank = fish runs ASR on it)"
+        required: false
+        default: ""
+      test_text:
+        description: "Test line to speak in the new voice"
+        required: true
+        default: "नमस्ते, यह मेरी क्लोन की गई आवाज़ है। आज से मैं इसी आवाज़ में बोलूँगी।"
+      model:
+        description: "TTS model"
+        required: true
+        default: "s3-pro-free"
+
+jobs:
+  clone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prepare samples
+        run: |
+          shopt -s nullglob
+          files=(samples/*.wav samples/*.mp3 samples/*.m4a samples/*.ogg samples/*.opus)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "::error::no audio found - put your reference clip in samples/"
+            exit 1
+          fi
+          mkdir -p out
+          i=0
+          for f in "${files[@]}"; do
+            i=$((i+1))
+            [ $i -gt 3 ] && break
+            ffmpeg -y -v error -i "$f" -ar 44100 -ac 1 -c:a pcm_s16le "out/v$i.wav"
+            echo "v$i.wav  $(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/v$i.wav") s  <- $f"
+          done
+          ls -l out/
+
+      - name: Create the model (voice clone)
+        id: create
+        env:
+          K: ${{ secrets.FISH_API_KEY }}
+          TITLE: ${{ inputs.title }}
+          TRANSCRIPT: ${{ inputs.transcript }}
+        run: |
+          ARGS=(-sS -X POST https://api.fish.audio/model
+                -H "Authorization: Bearer $K"
+                -F type=tts
+                -F train_mode=fast
+                -F visibility=private
+                -F "title=$TITLE"
+                -F "tags=cloned")
+          for f in out/v*.wav; do ARGS+=(-F "voices=@$f"); done
+          if [ -n "$TRANSCRIPT" ]; then ARGS+=(-F "texts=$TRANSCRIPT"); fi
+          curl "${ARGS[@]}" -o model.json -w "HTTP %{http_code}\n"
+          head -c 1500 model.json; echo
+          ID=$(jq -r '._id // .id // empty' model.json)
+          [ -n "$ID" ] || { echo "::error::no model id returned"; exit 1; }
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          echo "### Cloned voice id: \`$ID\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Wait until trained
+        env:
+          K: ${{ secrets.FISH_API_KEY }}
+          ID: ${{ steps.create.outputs.id }}
+        run: |
+          for i in $(seq 1 30); do
+            S=$(curl -sS "https://api.fish.audio/model/$ID" -H "Authorization: Bearer $K" | jq -r '.state')
+            echo "state=$S"
+            [ "$S" = "trained" ] && exit 0
+            [ "$S" = "failed" ] && { echo "::error::training failed"; exit 1; }
+            sleep 10
+          done
+          echo "::warning::still not trained after 5 min"
+
+      - name: Speak a test line in the new voice
+        env:
+          K: ${{ secrets.FISH_API_KEY }}
+          ID: ${{ steps.create.outputs.id }}
+          TEXT: ${{ inputs.test_text }}
+          MODEL: ${{ inputs.model }}
+        run: |
+          jq -n --arg t "$TEXT" --arg v "$ID" \
+            '{text:$t,format:"mp3",normalize:true,reference_id:$v}' > b.json
+          curl -sS -f -X POST https://api.fish.audio/v1/tts \
+            -H "Authorization: Bearer $K" -H "Content-Type: application/json" \
+            -H "model: $MODEL" --data-binary @b.json -o test.mp3 \
+            -w "HTTP %{http_code} %{size_download} bytes\n"
+          test -s test.mp3
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cloned-voice
+          path: |
+            test.mp3
+            model.json
+          if-no-files-found: warn
+          
