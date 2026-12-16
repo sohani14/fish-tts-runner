@@ -1,0 +1,160 @@
+{
+ "series": "tunnel-2018-savoie",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voices": {
+  "narrator": {
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "title": "Marcus - Deep Narrator | Audiobooks & Documentary",
+   "page": "https://fish.audio/m/bf4a01bacf1b43b188c2c13ebdc77166/"
+  },
+  "luc": {
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "title": "Calm Morning Walk - young male, conversational",
+   "page": "https://fish.audio/m/d5519a629e3240f3aa3607e12d75b4f0/"
+  },
+  "control": {
+   "voice": "536d3a5e000945adb7038665781a4aca",
+   "title": "Ethan - documentary/educational, clear and authoritative",
+   "page": "https://fish.audio/m/536d3a5e000945adb7038665781a4aca/"
+  }
+ },
+ "line_count": 15,
+ "lines": [
+  {
+   "id": "L01",
+   "line": "L01",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "In November 2018, a French railway inspector drove a maintenance cart 1.2 kilometers into a nineteenth-century mountain tunnel in Savoie.",
+   "caption": ""
+  },
+  {
+   "id": "L02",
+   "line": "L02",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Both steel gates were locked behind him. He was supposed to be completely alone.",
+   "caption": ""
+  },
+  {
+   "id": "L03",
+   "line": "L03",
+   "speaker": "narrator",
+   "emotion": "low",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "At 1:40 AM, his headlamp caught someone standing dead center between the rails.",
+   "caption": ""
+  },
+  {
+   "id": "L04",
+   "line": "L04",
+   "speaker": "luc",
+   "emotion": "excited",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "Hey! Off the tracks! This tunnel is closed!",
+   "caption": ""
+  },
+  {
+   "id": "L05",
+   "line": "L05",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Luc slammed the brake lever.",
+   "caption": ""
+  },
+  {
+   "id": "L06",
+   "line": "L06",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Sparks lit the damp granite walls as the cart skidded to a stop thirty meters short.",
+   "caption": ""
+  },
+  {
+   "id": "L07",
+   "line": "L07",
+   "speaker": "narrator",
+   "emotion": "low",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The figure didn't flinch.",
+   "caption": ""
+  },
+  {
+   "id": "L08",
+   "line": "L08",
+   "speaker": "narrator",
+   "emotion": "low",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Wearing a soaked, heavy coat, it slowly turned its head away from the beam, and stepped backward, straight into the solid rock wall, vanishing without a sound.",
+   "caption": ""
+  },
+  {
+   "id": "L09",
+   "line": "L09",
+   "speaker": "luc",
+   "emotion": "breathy",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "Control, this is Unit 4. I've got a trespasser at kilometer 1.2. No, wait, they just went into the stone.",
+   "caption": ""
+  },
+  {
+   "id": "L10",
+   "line": "L10",
+   "speaker": "control",
+   "emotion": "flat",
+   "voice": "536d3a5e000945adb7038665781a4aca",
+   "text": "Unit 4, repeat? Both tunnel portals have been bolted since eleven. Nothing is in there with you.",
+   "caption": ""
+  },
+  {
+   "id": "L11",
+   "line": "L11",
+   "speaker": "narrator",
+   "emotion": "low",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Then the cart's engine died.",
+   "caption": ""
+  },
+  {
+   "id": "L12",
+   "line": "L12",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "In the sudden silence, wet footsteps echoed from behind the cab. Luc whipped his headlamp around to the rear windshield.",
+   "caption": ""
+  },
+  {
+   "id": "L13",
+   "line": "L13",
+   "speaker": "narrator",
+   "emotion": "low",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Nothing was on the tracks. Just a fresh, dripping handprint pressed against the outside of the glass.",
+   "caption": ""
+  },
+  {
+   "id": "L14",
+   "line": "L14",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "When the engine finally caught, Luc threw it in reverse and never looked back.",
+   "caption": ""
+  },
+  {
+   "id": "L15",
+   "line": "L15",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The official log blamed a mechanical fault, until thermal cameras installed in that same tunnel recorded a human-shaped cold spot stepping out of the granite at 1:40 AM.",
+   "caption": ""
+  }
+ ]
+}
