@@ -1,0 +1,671 @@
+{
+ "series": "3:33 - The Missed Call (Hindi) - 5 parts, one narrator voice",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voice_style": "same cloned narrator voice in every part, restrained suspense - low, slow, not shouted",
+ "voices": {
+  "narrator": {
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "title": "kahaani-voice - private clone (language hi) - same voice as Ek Roti Zyada"
+  }
+ },
+ "pronunciation_rules": [
+  "All numbers written out in Devanagari words (तीन बजकर तैंतीस), never digits.",
+  "English loanwords transliterated in Devanagari (फ़ोन, मिस्ड कॉल, कैलेंडर, शॉर्ट सर्किट).",
+  "Nukta letters kept as-is (फ़, ज़, क़) so the narrator does not flatten them.",
+  "Short lines, one breath each, so the stitcher's 0.25 s gap lands like a pause."
+ ],
+ "line_count": 65,
+ "lines": [
+  {
+   "id": "P1L01",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] रात के तीन बजकर तैंतीस मिनट। आरव की आँख अचानक खुली।",
+   "caption": ""
+  },
+  {
+   "id": "P1L02",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] फ़ोन की स्क्रीन जल रही थी। मिस्ड कॉल।",
+   "caption": ""
+  },
+  {
+   "id": "P1L03",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] नंबर वही था, जो पिछले इक्कीस दिनों से रोज़ इसी वक़्त आता था।",
+   "caption": ""
+  },
+  {
+   "id": "P1L04",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] आरव ने नंबर कई बार टाइप किया। हर बार जवाब मिला, यह नंबर मौजूद नहीं है।",
+   "caption": ""
+  },
+  {
+   "id": "P1L05",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] पहले उसने सोचा कोई ग़लती होगी। फिर ग्यारहवें दिन उसने वापस कॉल किया।",
+   "caption": ""
+  },
+  {
+   "id": "P1L06",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] दूसरी तरफ़ से आवाज़ नहीं आई। बस साँसें। धीमी, लंबी साँसें।",
+   "caption": ""
+  },
+  {
+   "id": "P1L07",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] और फिर एक औरत की आवाज़ ने कहा, तुम आ गए?",
+   "caption": ""
+  },
+  {
+   "id": "P1L08",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव ने पूछा, कौन बोल रहा है?",
+   "caption": ""
+  },
+  {
+   "id": "P1L09",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] जवाब आया, मैं वही हूँ जिसे तुमने छोड़ा था।",
+   "caption": ""
+  },
+  {
+   "id": "P1L10",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] कॉल कट गई। स्क्रीन पर समय था, तीन बजकर तैंतीस मिनट।",
+   "caption": ""
+  },
+  {
+   "id": "P1L11",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] आरव ने खुद को समझाया, कोई प्रैंक होगा। पर उस रात वह सो नहीं पाया।",
+   "caption": ""
+  },
+  {
+   "id": "P1L12",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] अगली रात, ठीक तीन बजकर तैंतीस मिनट पर, फ़ोन फिर बजा।",
+   "caption": ""
+  },
+  {
+   "id": "P1L13",
+   "part": 1,
+   "part_title": "तीन बजकर तैंतीस मिनट",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] इस बार मिस्ड कॉल नहीं थी। इस बार घंटी बज रही थी। और आरव ने उठाया।",
+   "caption": ""
+  },
+  {
+   "id": "P2L01",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] हेलो? आरव की आवाज़ काँप रही थी।",
+   "caption": ""
+  },
+  {
+   "id": "P2L02",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] दूसरी तरफ़ वही साँसें। फिर वही औरत, तुम ठीक हो?",
+   "caption": ""
+  },
+  {
+   "id": "P2L03",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] आरव ने कहा, तुम कौन हो? मुझे क्यों फ़ोन कर रही हो?",
+   "caption": ""
+  },
+  {
+   "id": "P2L04",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] उसने जवाब नहीं दिया। उसने बस कहा, अपने पीछे देखो।",
+   "caption": ""
+  },
+  {
+   "id": "P2L05",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव पलटा। कमरा खाली था।",
+   "caption": ""
+  },
+  {
+   "id": "P2L06",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] औरत हँसी। नहीं, दीवार की तरफ़ देखो।",
+   "caption": ""
+  },
+  {
+   "id": "P2L07",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव की नज़र दीवार पर पड़ी। वहाँ एक कैलेंडर टँगा था। उस पर तारीख़ थी, पंद्रह साल पुरानी।",
+   "caption": ""
+  },
+  {
+   "id": "P2L08",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] आरव ने कहा, यह कैलेंडर मेरे कमरे में कब से है?",
+   "caption": ""
+  },
+  {
+   "id": "P2L09",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] औरत बोली, जब से तुम यहाँ आए हो। यह कमरा पहले मेरा था।",
+   "caption": ""
+  },
+  {
+   "id": "P2L10",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव ने फ़ोन काट दिया। उसने कैलेंडर उतारा। पीछे कुछ लिखा था।",
+   "caption": ""
+  },
+  {
+   "id": "P2L11",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] एक नाम, मीरा। और एक तारीख़, जिस दिन वह जलकर मरी थी।",
+   "caption": ""
+  },
+  {
+   "id": "P2L12",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] उसी रात, तीन बजकर तैंतीस मिनट पर, फ़ोन फिर बजा।",
+   "caption": ""
+  },
+  {
+   "id": "P2L13",
+   "part": 2,
+   "part_title": "आवाज़",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] और इस बार एक संदेश आया, तुम मेरे घर में रह रहे हो।",
+   "caption": ""
+  },
+  {
+   "id": "P3L01",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] आरव ने अगली सुबह मकान मालिक को फ़ोन किया।",
+   "caption": ""
+  },
+  {
+   "id": "P3L02",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] मकान मालिक चुप हो गया। फिर बोला, उस कमरे में पहले एक लड़की रहती थी।",
+   "caption": ""
+  },
+  {
+   "id": "P3L03",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] उसका नाम मीरा था। पंद्रह साल पहले उस घर में आग लगी थी।",
+   "caption": ""
+  },
+  {
+   "id": "P3L04",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] पूरा मोहल्ला जानता था। पर कोई बात नहीं करता था।",
+   "caption": ""
+  },
+  {
+   "id": "P3L05",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] आरव ने पुराने अख़बार खोजे। एक ख़बर मिली।",
+   "caption": ""
+  },
+  {
+   "id": "P3L06",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] लिखा था, रात तीन बजकर तैंतीस मिनट पर घर में आग लगी। लड़की अंदर फँसी रह गई।",
+   "caption": ""
+  },
+  {
+   "id": "P3L07",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] आग का कारण? शॉर्ट सर्किट। पर एक गवाह ने कहा था, उस रात मीरा को कोई फ़ोन आया था।",
+   "caption": ""
+  },
+  {
+   "id": "P3L08",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] और वह फ़ोन उसे घर के पिछले कमरे में ले गया। वहीं आग शुरू हुई थी।",
+   "caption": ""
+  },
+  {
+   "id": "P3L09",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] आरव ने फ़ोन का नंबर फिर देखा। उसके हाथ ठंडे पड़ गए।",
+   "caption": ""
+  },
+  {
+   "id": "P3L10",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] वह नंबर उसके पुराने फ़ोन का था। वह फ़ोन जो उसने पंद्रह साल पहले खो दिया था।",
+   "caption": ""
+  },
+  {
+   "id": "P3L11",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] पंद्रह साल पहले। जब आरव आठ साल का था। जब उसने एक मज़ाक किया था।",
+   "caption": ""
+  },
+  {
+   "id": "P3L12",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] और उस रात, तीन बजकर तैंतीस मिनट पर, फ़ोन फिर बजा।",
+   "caption": ""
+  },
+  {
+   "id": "P3L13",
+   "part": 3,
+   "part_title": "मीरा",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव ने उठाया। औरत बोली, अब तुम्हें याद आया?",
+   "caption": ""
+  },
+  {
+   "id": "P4L01",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव ने कहा, मीरा, मैं माफ़ी माँगता हूँ।",
+   "caption": ""
+  },
+  {
+   "id": "P4L02",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] दूसरी तरफ़ से सिर्फ़ साँसें आईं।",
+   "caption": ""
+  },
+  {
+   "id": "P4L03",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] वह रात उसकी ज़िंदगी का सबसे बड़ा पछतावा था।",
+   "caption": ""
+  },
+  {
+   "id": "P4L04",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आठ साल का आरव रात में उठा। उसने फ़ोन उठाया। मज़ाक में उसने एक नंबर मिलाया।",
+   "caption": ""
+  },
+  {
+   "id": "P4L05",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] उसने कहा, तुम्हारे घर में आग लगी है। भागो।",
+   "caption": ""
+  },
+  {
+   "id": "P4L06",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] वह मज़ाक था। पर मीरा डर गई। वह अंधेरे में पिछले कमरे की तरफ़ भागी।",
+   "caption": ""
+  },
+  {
+   "id": "P4L07",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] वहाँ मोमबत्ती जल रही थी। पर्दा उससे छू गया। और घर जल गया।",
+   "caption": ""
+  },
+  {
+   "id": "P4L08",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव को कभी पता नहीं चला कि उसका फ़ोन उस घर तक पहुँच गया था।",
+   "caption": ""
+  },
+  {
+   "id": "P4L09",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] उसे सिर्फ़ इतना याद रहा, अगले दिन फ़ोन खो गया था। उसे लगा बस यही हुआ।",
+   "caption": ""
+  },
+  {
+   "id": "P4L10",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] औरत बोली, मैं मरते वक़्त तुम्हारा नाम नहीं जानती थी। सिर्फ़ तुम्हारी आवाज़ जानती थी।",
+   "caption": ""
+  },
+  {
+   "id": "P4L11",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] अब तुम वही घर में सो रहे हो। अब मुझे तुम्हारा नाम पता है।",
+   "caption": ""
+  },
+  {
+   "id": "P4L12",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] फ़ोन कटा। कमरे की बत्ती अपने आप जल उठी।",
+   "caption": ""
+  },
+  {
+   "id": "P4L13",
+   "part": 4,
+   "part_title": "वो रात",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] और तीन बजकर तैंतीस मिनट पर, पिछले कमरे की तरफ़ से कोई आवाज़ आई।",
+   "caption": ""
+  },
+  {
+   "id": "P5L01",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव ने दरवाज़ा खोला। पिछला कमरा खाली था। बस दीवार पर एक पुराना फ़ोन टँगा था।",
+   "caption": ""
+  },
+  {
+   "id": "P5L02",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] वह फ़ोन बज रहा था। ज़मीन पर एक काग़ज़ पड़ा था। उस पर एक नंबर लिखा था।",
+   "caption": ""
+  },
+  {
+   "id": "P5L03",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] आरव ने वह नंबर मिलाया। इस बार उसने मज़ाक नहीं किया।",
+   "caption": ""
+  },
+  {
+   "id": "P5L04",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] दूसरी तरफ़ से वही आवाज़ आई, तुमने याद किया?",
+   "caption": ""
+  },
+  {
+   "id": "P5L05",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] आरव ने कहा, मैंने तुम्हें मारा है। मैं माफ़ी माँगता हूँ।",
+   "caption": ""
+  },
+  {
+   "id": "P5L06",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] चुप्पी। बहुत लंबी चुप्पी।",
+   "caption": ""
+  },
+  {
+   "id": "P5L07",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] फिर वह बोली, तुमने नहीं मारा। तुम आठ साल के थे। पर तुम्हें सच बोलना पड़ेगा।",
+   "caption": ""
+  },
+  {
+   "id": "P5L08",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] आरव समझ गया। माफ़ी घर के बाहर बोलनी थी।",
+   "caption": ""
+  },
+  {
+   "id": "P5L09",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] अगली सुबह आरव उसी जगह पहुँचा, जहाँ पहले वह घर था। खाली ज़मीन। एक पत्थर।",
+   "caption": ""
+  },
+  {
+   "id": "P5L10",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] उसने सब कुछ कहा। अपना नाम बताया। और वह रोया।",
+   "caption": ""
+  },
+  {
+   "id": "P5L11",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] और उस रात, तीन बजकर तैंतीस मिनट पर, फ़ोन नहीं बजा।",
+   "caption": ""
+  },
+  {
+   "id": "P5L12",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] पहली बार। पंद्रह साल में पहली बार। आरव सुकून से सो गया।",
+   "caption": ""
+  },
+  {
+   "id": "P5L13",
+   "part": 5,
+   "part_title": "आख़िरी कॉल",
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] पर सुबह उठकर उसने फ़ोन देखा। एक मिस्ड कॉल थी। समय था, तीन बजकर तैंतीस मिनट। और नंबर था, आरव का खुद का।",
+   "caption": ""
+  }
+ ]
+}
