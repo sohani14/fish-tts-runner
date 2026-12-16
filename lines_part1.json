@@ -1,0 +1,310 @@
+{
+ "series": "The Man Who Was Already Dead - Part 1",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voices": {
+  "narrator": {
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "title": "Marcus - Deep Narrator | Audiobooks & Documentary"
+  },
+  "doctor": {
+   "voice": "536d3a5e000945adb7038665781a4aca",
+   "title": "Ethan - documentary/educational, clear and authoritative"
+  },
+  "patient": {
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "title": "Calm Morning Walk - young male, conversational"
+  }
+ },
+ "line_count": 32,
+ "lines": [
+  {
+   "id": "L01",
+   "line": "L01",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Indore. March 2019. A thirty-four-year-old man tells his doctor he died three days ago.",
+   "caption": ""
+  },
+  {
+   "id": "L02",
+   "line": "L02",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The doctor does the only thing he can. He checks the pulse.",
+   "caption": ""
+  },
+  {
+   "id": "L03",
+   "line": "L03",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Seventy-one beats a minute.",
+   "caption": ""
+  },
+  {
+   "id": "L04",
+   "line": "L04",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The man is not joking. He is not crying. He is calm.",
+   "caption": ""
+  },
+  {
+   "id": "L05",
+   "line": "L05",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "This is not a ghost story. It has a name, and doctors have written it down for over a hundred years.",
+   "caption": ""
+  },
+  {
+   "id": "L06",
+   "line": "L06",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "It starts after fever, after injury, after the brain is starved of blood.",
+   "caption": ""
+  },
+  {
+   "id": "L07",
+   "line": "L07",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The patient does not believe he is dead. He knows it.",
+   "caption": ""
+  },
+  {
+   "id": "L08",
+   "line": "L08",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "By the second day, he stopped eating. Dead men do not need food.",
+   "caption": ""
+  },
+  {
+   "id": "L09",
+   "line": "L09",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "He refused blankets. Dead men do not feel cold.",
+   "caption": ""
+  },
+  {
+   "id": "L10",
+   "line": "L10",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The nurses covered him anyway. He pushed them off, politely, every time.",
+   "caption": ""
+  },
+  {
+   "id": "L11",
+   "line": "L11",
+   "speaker": "patient",
+   "emotion": "flat",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "Why are you keeping me warm?",
+   "caption": ""
+  },
+  {
+   "id": "L12",
+   "line": "L12",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "On the third day he made a request. Take me to the mortuary.",
+   "caption": ""
+  },
+  {
+   "id": "L13",
+   "line": "L13",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "He said it the way you ask for a glass of water.",
+   "caption": ""
+  },
+  {
+   "id": "L14",
+   "line": "L14",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "That is the part the staff could not sleep over. Not the words. The calm.",
+   "caption": ""
+  },
+  {
+   "id": "L15",
+   "line": "L15",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The doctor tried the oldest test in the book. He held up a mirror.",
+   "caption": ""
+  },
+  {
+   "id": "L16",
+   "line": "L16",
+   "speaker": "doctor",
+   "emotion": "flat",
+   "voice": "536d3a5e000945adb7038665781a4aca",
+   "text": "Look. Explain this to me. How is a dead man breathing?",
+   "caption": ""
+  },
+  {
+   "id": "L17",
+   "line": "L17",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The patient looked for a long time.",
+   "caption": ""
+  },
+  {
+   "id": "L18",
+   "line": "L18",
+   "speaker": "patient",
+   "emotion": "flat",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "That is not me. That is the body.",
+   "caption": ""
+  },
+  {
+   "id": "L19",
+   "line": "L19",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Then he asked the doctor to cover the mirror. He said it was rude to stare.",
+   "caption": ""
+  },
+  {
+   "id": "L20",
+   "line": "L20",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "By the fifth night the ward was used to him. That was the mistake.",
+   "caption": ""
+  },
+  {
+   "id": "L21",
+   "line": "L21",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "He told the night nurse the room was not a room. It was a waiting room.",
+   "caption": ""
+  },
+  {
+   "id": "L22",
+   "line": "L22",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "And someone was coming to collect him. Tonight.",
+   "caption": ""
+  },
+  {
+   "id": "L23",
+   "line": "L23",
+   "speaker": "patient",
+   "emotion": "flat",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "Don't be afraid when they come. They won't take you.",
+   "caption": ""
+  },
+  {
+   "id": "L24",
+   "line": "L24",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "At three oh four in the morning, he sat up straight.",
+   "caption": ""
+  },
+  {
+   "id": "L25",
+   "line": "L25",
+   "speaker": "patient",
+   "emotion": "flat",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "They're here.",
+   "caption": ""
+  },
+  {
+   "id": "L26",
+   "line": "L26",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The door opened.",
+   "caption": ""
+  },
+  {
+   "id": "L27",
+   "line": "L27",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "It was the nurse, doing her round. She had done it every night for a week.",
+   "caption": ""
+  },
+  {
+   "id": "L28",
+   "line": "L28",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "He recovered. The fever left, and so did the certainty.",
+   "caption": ""
+  },
+  {
+   "id": "L29",
+   "line": "L29",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "Doctors call it Cotard's syndrome. The brain, damaged, decides the body is already gone.",
+   "caption": ""
+  },
+  {
+   "id": "L30",
+   "line": "L30",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "But there is one thing nobody can explain. He has no memory of that week. None.",
+   "caption": ""
+  },
+  {
+   "id": "L31",
+   "line": "L31",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "The staff remember every word. He remembers nothing.",
+   "caption": ""
+  },
+  {
+   "id": "L32",
+   "line": "L32",
+   "speaker": "narrator",
+   "emotion": "flat",
+   "voice": "bf4a01bacf1b43b188c2c13ebdc77166",
+   "text": "So who was speaking in that room?",
+   "caption": ""
+  }
+ ]
+  }
