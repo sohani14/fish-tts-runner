@@ -1,0 +1,195 @@
+{
+ "series": "Never Read Your Cat's Mind (English)",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voice_style": "warm, slightly deadpan storytelling - conversational, not an announcer",
+ "voices": {
+  "narrator": {
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "title": "Calm Morning Walk - young male, relaxed conversational, warm, never announcer"
+  }
+ },
+ "line_count": 20,
+ "lines": [
+  {
+   "id": "C01",
+   "line": "C01",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Never read your cat's mind.",
+   "caption": ""
+  },
+  {
+   "id": "C02",
+   "line": "C02",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Maya did...",
+   "caption": ""
+  },
+  {
+   "id": "C03",
+   "line": "C03",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] And the cat noticed.",
+   "caption": ""
+  },
+  {
+   "id": "C04",
+   "line": "C04",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] It started when she woke up seeing everyone's thoughts, on little pop-up signs.",
+   "caption": ""
+  },
+  {
+   "id": "C05",
+   "line": "C05",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] At school, her teacher asked a really hard question.",
+   "caption": ""
+  },
+  {
+   "id": "C06",
+   "line": "C06",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] His sign said, I don't know either.",
+   "caption": ""
+  },
+  {
+   "id": "C07",
+   "line": "C07",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] At home, the TV broke.",
+   "caption": ""
+  },
+  {
+   "id": "C08",
+   "line": "C08",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Dad said, Stand back. I've got this.",
+   "caption": ""
+  },
+  {
+   "id": "C09",
+   "line": "C09",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] His sign said, Pretend to fix it.",
+   "caption": ""
+  },
+  {
+   "id": "C10",
+   "line": "C10",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Then she saw the cat.",
+   "caption": ""
+  },
+  {
+   "id": "C11",
+   "line": "C11",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Its sign said, Step one. Become mayor.",
+   "caption": ""
+  },
+  {
+   "id": "C12",
+   "line": "C12",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Maya ran to warn the town.",
+   "caption": ""
+  },
+  {
+   "id": "C13",
+   "line": "C13",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Nobody believed her.",
+   "caption": ""
+  },
+  {
+   "id": "C14",
+   "line": "C14",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] By lunch, the cat was on stage.",
+   "caption": ""
+  },
+  {
+   "id": "C15",
+   "line": "C15",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] By dinner, it had won.",
+   "caption": ""
+  },
+  {
+   "id": "C16",
+   "line": "C16",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] Everyone cheered, while every sign said, Did we just vote for a cat?",
+   "caption": ""
+  },
+  {
+   "id": "C17",
+   "line": "C17",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Then the new mayor looked straight at Maya.",
+   "caption": ""
+  },
+  {
+   "id": "C18",
+   "line": "C18",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Its sign said, I know you can read this.",
+   "caption": ""
+  },
+  {
+   "id": "C19",
+   "line": "C19",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Today, Maya is deputy mayor.",
+   "caption": ""
+  },
+  {
+   "id": "C20",
+   "line": "C20",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] She mostly opens tuna.",
+   "caption": ""
+  }
+ ]
+}
