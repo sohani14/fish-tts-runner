@@ -1,0 +1,71 @@
+name: Part VO (Fish Audio)
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "lines file to render"
+        required: false
+        default: "lines_all.json"
+
+jobs:
+  vo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate every line
+        env:
+          K: ${{ secrets.FISH_API_KEY }}
+        run: |
+          set -euo pipefail
+          python3 - "${{ github.event.inputs.spec || 'lines_all.json' }}" <<'PY'
+          import json, os, subprocess, sys
+          spec_path = sys.argv[1] if len(sys.argv) > 1 else "lines_all.json"
+          spec = json.load(open(spec_path, encoding="utf-8"))
+          model = spec.get("model", "s3-pro-free")
+          endpoint = spec.get("endpoint", "https://api.fish.audio/v1/tts")
+          key = os.environ["K"]
+          os.makedirs("vo", exist_ok=True)
+          bad = []
+          for ln in spec["lines"]:
+              out = "vo/%s.mp3" % ln["id"]
+              body = json.dumps({
+                  "text": ln["text"],
+                  "reference_id": ln["voice"],
+                  "format": "mp3",
+                  "sample_rate": 44100,
+                  "normalize": True,
+              }, ensure_ascii=False)
+              r = subprocess.run([
+                  "curl", "-sS", "-X", "POST", endpoint,
+                  "-H", "Authorization: Bearer " + key,
+                  "-H", "Content-Type: application/json",
+                  "-H", "model: " + model,
+                  "--data-binary", body,
+                  "-o", out, "-w", "%{http_code}",
+              ], capture_output=True, text=True)
+              code = (r.stdout or "").strip()[-3:]
+              size = os.path.getsize(out) if os.path.exists(out) else 0
+              print("%-4s %-11s HTTP %s  %7d B  %s" % (ln["id"], ln["speaker"], code, size,
+                                                       ln["text"][:28]))
+              if code != "200" or size < 2000:
+                  bad.append(ln["id"])
+          if bad:
+              print("FAILED LINES:", ", ".join(bad))
+              open("failed.txt","w").write("\n".join(bad))
+              sys.exit(1)
+          print("OK - %d mp3 files" % len(spec["lines"]))
+          PY
+
+      - name: Report sizes
+        if: always()
+        run: ls -l vo || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ github.event.inputs.spec || 'lines_all.json' }}
+          path: vo
+          if-no-files-found: warn
