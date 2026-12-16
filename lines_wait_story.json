@@ -1,0 +1,240 @@
+{
+ "series": "Wait! - The Freeze (English)",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voice_style": "warm, slightly deadpan storytelling - conversational, not an announcer",
+ "voices": {
+  "narrator": {
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "title": "Calm Morning Walk - young male, relaxed conversational, warm, never announcer"
+  }
+ },
+ "line_count": 25,
+ "lines": [
+  {
+   "id": "W01",
+   "line": "W01",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] This guy was one second from getting fired.",
+   "caption": ""
+  },
+  {
+   "id": "W02",
+   "line": "W02",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] So he said one word.",
+   "caption": ""
+  },
+  {
+   "id": "W03",
+   "line": "W03",
+   "speaker": "narrator",
+   "emotion": "shouting",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[shouting] Wait!",
+   "caption": ""
+  },
+  {
+   "id": "W04",
+   "line": "W04",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] And the whole town turned into statues.",
+   "caption": ""
+  },
+  {
+   "id": "W05",
+   "line": "W05",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] He just found the ultimate cheat code.",
+   "caption": ""
+  },
+  {
+   "id": "W06",
+   "line": "W06",
+   "speaker": "narrator",
+   "emotion": "surprised",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[surprised] Dentist visit?",
+   "caption": ""
+  },
+  {
+   "id": "W07",
+   "line": "W07",
+   "speaker": "narrator",
+   "emotion": "shouting",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[shouting] Wait!",
+   "caption": ""
+  },
+  {
+   "id": "W08",
+   "line": "W08",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Appointment canceled.",
+   "caption": ""
+  },
+  {
+   "id": "W09",
+   "line": "W09",
+   "speaker": "narrator",
+   "emotion": "surprised",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[surprised] Surprise pop quiz?",
+   "caption": ""
+  },
+  {
+   "id": "W10",
+   "line": "W10",
+   "speaker": "narrator",
+   "emotion": "shouting",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[shouting] Wait!",
+   "caption": ""
+  },
+  {
+   "id": "W11",
+   "line": "W11",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] See ya never.",
+   "caption": ""
+  },
+  {
+   "id": "W12",
+   "line": "W12",
+   "speaker": "narrator",
+   "emotion": "surprised",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[surprised] Speeding ticket?",
+   "caption": ""
+  },
+  {
+   "id": "W13",
+   "line": "W13",
+   "speaker": "narrator",
+   "emotion": "shouting",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[shouting] Wait!",
+   "caption": ""
+  },
+  {
+   "id": "W14",
+   "line": "W14",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Not today.",
+   "caption": ""
+  },
+  {
+   "id": "W15",
+   "line": "W15",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Soon he had the whole town on pause.",
+   "caption": ""
+  },
+  {
+   "id": "W16",
+   "line": "W16",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Empty streets. Zero lines.",
+   "caption": ""
+  },
+  {
+   "id": "W17",
+   "line": "W17",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] He felt like a king.",
+   "caption": ""
+  },
+  {
+   "id": "W18",
+   "line": "W18",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Until he forgot one tiny rule.",
+   "caption": ""
+  },
+  {
+   "id": "W19",
+   "line": "W19",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] The freeze works on anyone who says the word.",
+   "caption": ""
+  },
+  {
+   "id": "W20",
+   "line": "W20",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] Then a chicken walked off with his trophy.",
+   "caption": ""
+  },
+  {
+   "id": "W21",
+   "line": "W21",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[whispering] He stared and whispered,",
+   "caption": ""
+  },
+  {
+   "id": "W22",
+   "line": "W22",
+   "speaker": "narrator",
+   "emotion": "whispering",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[whispering] Wait, what?",
+   "caption": ""
+  },
+  {
+   "id": "W23",
+   "line": "W23",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Frozen.",
+   "caption": ""
+  },
+  {
+   "id": "W24",
+   "line": "W24",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] That was three days ago.",
+   "caption": ""
+  },
+  {
+   "id": "W25",
+   "line": "W25",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] The chicken is mayor now.",
+   "caption": ""
+  }
+ ]
+}
