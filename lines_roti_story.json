@@ -1,0 +1,150 @@
+{
+ "series": "Ek Roti Zyada (Hinglish) - cloned voice",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voice_style": "cloned voice, restrained storytelling - quiet, not dramatic",
+ "voices": {
+  "narrator": {
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "title": "kahaani-voice - private clone (trained 2026-12-14 from samples/sample-24s.wav, language hi)"
+  }
+ },
+ "line_count": 15,
+ "lines": [
+  {
+   "id": "H01",
+   "line": "H01",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Mere school ke tiffin mein hamesha ek roti zyada hoti thi.",
+   "caption": ""
+  },
+  {
+   "id": "H02",
+   "line": "H02",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Main sochta tha maa ko ginti nahi aati.",
+   "caption": ""
+  },
+  {
+   "id": "H03",
+   "line": "H03",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[amused] Kabhi main woh roti kha jaata, kabhi wapas le aata.",
+   "caption": ""
+  },
+  {
+   "id": "H04",
+   "line": "H04",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Maa kuch nahi kehti thi — bas agle din phir ek roti zyada.",
+   "caption": ""
+  },
+  {
+   "id": "H05",
+   "line": "H05",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Class dasvin mein ek din main chowkidaar ke paas baith gaya.",
+   "caption": ""
+  },
+  {
+   "id": "H06",
+   "line": "H06",
+   "speaker": "narrator",
+   "emotion": "surprised",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[surprised] Unhone poocha, beta, tumhare tiffin mein do rotiyan kyun hoti hain?",
+   "caption": ""
+  },
+  {
+   "id": "H07",
+   "line": "H07",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Maine kaha, pata nahi.",
+   "caption": ""
+  },
+  {
+   "id": "H08",
+   "line": "H08",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Woh hase aur bole — teri maa roz subah aati thi.",
+   "caption": ""
+  },
+  {
+   "id": "H09",
+   "line": "H09",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] Kehti thi, mera beta khaana nahi khata, isko de dena.",
+   "caption": ""
+  },
+  {
+   "id": "H10",
+   "line": "H10",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] Main roz teri maa ki roti kha jaata tha.",
+   "caption": ""
+  },
+  {
+   "id": "H11",
+   "line": "H11",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] Main wahan chup chaap baith gaya.",
+   "caption": ""
+  },
+  {
+   "id": "H12",
+   "line": "H12",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] Pandrah saal tak maa ko lagta raha ki main bhookha hoon.",
+   "caption": ""
+  },
+  {
+   "id": "H13",
+   "line": "H13",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] Aur main roz do rotiyan kha raha tha.",
+   "caption": ""
+  },
+  {
+   "id": "H14",
+   "line": "H14",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Aaj bhi tiffin bharta hoon to ek roti zyada rakhta hoon.",
+   "caption": ""
+  },
+  {
+   "id": "H15",
+   "line": "H15",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] Kyunki maa ka dar ab meri aadat hai.",
+   "caption": ""
+  }
+ ]
+}
