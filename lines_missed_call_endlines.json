@@ -1,0 +1,59 @@
+{
+ "series": "3:33 - end lines (5)",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voices": {
+  "narrator": {
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "title": "kahaani-voice - same clone as the series"
+  }
+ },
+ "line_count": 5,
+ "lines": [
+  {
+   "id": "E1",
+   "part": 1,
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] पहला सवाल अनसुलझा है। अगला हिस्सा कल, इसी पेज पर। फ़ॉलो कर लो।",
+   "caption": "पहला सवाल अनसुलझा है। अगला हिस्सा कल, इसी पेज पर। फ़ॉलो कर लो।"
+  },
+  {
+   "id": "E2",
+   "part": 2,
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] जिसकी आवाज़ आ रही है, वो अगले हिस्से में सामने आएगी। फ़ॉलो कर लो।",
+   "caption": "जिसकी आवाज़ आ रही है, वो अगले हिस्से में सामने आएगी। फ़ॉलो कर लो।"
+  },
+  {
+   "id": "E3",
+   "part": 3,
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[serious] आधा सच सामने आ गया। आधा कल। फ़ॉलो कर लो।",
+   "caption": "आधा सच सामने आ गया। आधा कल। फ़ॉलो कर लो।"
+  },
+  {
+   "id": "E4",
+   "part": 4,
+   "speaker": "narrator",
+   "emotion": "tense",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[tense] अब सिर्फ़ एक रात बची है। अगला हिस्सा कल, इसी पेज पर। फ़ॉलो कर लो।",
+   "caption": "अब सिर्फ़ एक रात बची है। अगला हिस्सा कल, इसी पेज पर। फ़ॉलो कर लो।"
+  },
+  {
+   "id": "E5",
+   "part": 5,
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "fccdc6ed10b04b31b41acfacd45ad1f8",
+   "text": "[calm] कहानी ख़त्म हुई, पर तीन बजकर तैंतीस मिनट अभी भी चल रहा है। अगली कहानी के लिए फ़ॉलो कर लो।",
+   "caption": "कहानी ख़त्म हुई, पर तीन बजकर तैंतीस मिनट अभी भी चल रहा है। अगली कहानी के लिए फ़ॉलो कर लो।"
+  }
+ ]
+}
