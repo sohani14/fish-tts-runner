@@ -1,0 +1,186 @@
+{
+ "series": "The Bus That Waits For One Person (English)",
+ "model": "s3-pro-free",
+ "endpoint": "https://api.fish.audio/v1/tts",
+ "voice_style": "warm, slightly deadpan storytelling - conversational, not an announcer",
+ "voices": {
+  "narrator": {
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "title": "Calm Morning Walk - young male, relaxed conversational, warm, never announcer"
+  }
+ },
+ "line_count": 19,
+ "lines": [
+  {
+   "id": "B01",
+   "line": "B01",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] In this town, the school bus waits for exactly one person.",
+   "caption": ""
+  },
+  {
+   "id": "B02",
+   "line": "B02",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] It is not me.",
+   "caption": ""
+  },
+  {
+   "id": "B03",
+   "line": "B03",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] It's 7:59.",
+   "caption": ""
+  },
+  {
+   "id": "B04",
+   "line": "B04",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Block one: the neighbour's chicken. Kevin.",
+   "caption": ""
+  },
+  {
+   "id": "B05",
+   "line": "B05",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Kevin does not move for anyone. Not even buses.",
+   "caption": ""
+  },
+  {
+   "id": "B06",
+   "line": "B06",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] I lost four seconds and some dignity.",
+   "caption": ""
+  },
+  {
+   "id": "B07",
+   "line": "B07",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Block two: the slowest grandma in the entire town.",
+   "caption": ""
+  },
+  {
+   "id": "B08",
+   "line": "B08",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] She walks at zero point four miles per hour. Uphill.",
+   "caption": ""
+  },
+  {
+   "id": "B09",
+   "line": "B09",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] Block three: a dog with opinions about my shoes.",
+   "caption": ""
+  },
+  {
+   "id": "B10",
+   "line": "B10",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] I ran. The dog ran faster. The chicken ran too. For fun.",
+   "caption": ""
+  },
+  {
+   "id": "B11",
+   "line": "B11",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] I lost a shoe. He kept it.",
+   "caption": ""
+  },
+  {
+   "id": "B12",
+   "line": "B12",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Twenty seconds left.",
+   "caption": ""
+  },
+  {
+   "id": "B13",
+   "line": "B13",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] The bus doors started to close.",
+   "caption": ""
+  },
+  {
+   "id": "B14",
+   "line": "B14",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] So I jumped. Full superhero. Zero style.",
+   "caption": ""
+  },
+  {
+   "id": "B15",
+   "line": "B15",
+   "speaker": "narrator",
+   "emotion": "amused",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[amused] I made it. Barely breathing. Fully legendary.",
+   "caption": ""
+  },
+  {
+   "id": "B16",
+   "line": "B16",
+   "speaker": "narrator",
+   "emotion": "serious",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[serious] Then I looked up.",
+   "caption": ""
+  },
+  {
+   "id": "B17",
+   "line": "B17",
+   "speaker": "narrator",
+   "emotion": "surprised",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[surprised] Grandma was driving.",
+   "caption": ""
+  },
+  {
+   "id": "B18",
+   "line": "B18",
+   "speaker": "narrator",
+   "emotion": "surprised",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[surprised] She wasn't slow. She was waiting. For me.",
+   "caption": ""
+  },
+  {
+   "id": "B19",
+   "line": "B19",
+   "speaker": "narrator",
+   "emotion": "calm",
+   "voice": "d5519a629e3240f3aa3607e12d75b4f0",
+   "text": "[calm] And that's how I got to school on time, in a bus driven by a very patient grandma.",
+   "caption": ""
+  }
+ ]
+}
