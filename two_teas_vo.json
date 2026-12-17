@@ -1,0 +1,173 @@
+{
+ "project": "two_teas",
+ "model": "s3-pro-free",
+ "duration_s": 105,
+ "voices": {
+  "MEERA": {
+   "name": "Candid Female Voice",
+   "id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "url": "https://fish.audio/m/f0abc2198b8740b7a4ed65b0c754f36e/"
+  },
+  "SOLDIER": {
+   "name": "Calm Deep Male Voice",
+   "id": "a8527bea01f84bf7a23ba420ee9d3957",
+   "url": "https://fish.audio/m/a8527bea01f84bf7a23ba420ee9d3957/"
+  }
+ },
+ "lines": [
+  {
+   "id": "N1",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "Every night at 3:11, the same man orders two teas. He drinks one. He leaves the other on the bench. It has been a year.",
+   "emotion": "calm, plain, telling it after the fact",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 0.5,
+   "end_s": 5.5,
+   "out": "vo/N1.mp3"
+  },
+  {
+   "id": "N2",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "I run this stall. I see everything on this street. I did not understand this.",
+   "emotion": "quiet, a little puzzled",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 6.5,
+   "end_s": 11.5,
+   "out": "vo/N2.mp3"
+  },
+  {
+   "id": "D1",
+   "speaker": "SOLDIER",
+   "kind": "dialogue",
+   "text": "Two.",
+   "emotion": "flat, polite, no hurry",
+   "voice_id": "a8527bea01f84bf7a23ba420ee9d3957",
+   "start_s": 12.5,
+   "end_s": 14.5,
+   "out": "vo/D1.mp3"
+  },
+  {
+   "id": "D2",
+   "speaker": "MEERA",
+   "kind": "dialogue",
+   "text": "The second one always goes cold.",
+   "emotion": "matter-of-fact, watching him",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 18.5,
+   "end_s": 21.5,
+   "out": "vo/D2.mp3"
+  },
+  {
+   "id": "D3",
+   "speaker": "SOLDIER",
+   "kind": "dialogue",
+   "text": "I know.",
+   "emotion": "short, closed, no explanation",
+   "voice_id": "a8527bea01f84bf7a23ba420ee9d3957",
+   "start_s": 24.5,
+   "end_s": 26.5,
+   "out": "vo/D3.mp3"
+  },
+  {
+   "id": "N3",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "He never sat down. He never looked at the bench either.",
+   "emotion": "quiet, noticing",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 30.5,
+   "end_s": 37.0,
+   "out": "vo/N3.mp3"
+  },
+  {
+   "id": "N4",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "Eleven minutes past three. Then he walked away.",
+   "emotion": "low, uneasy",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 38.5,
+   "end_s": 43.0,
+   "out": "vo/N4.mp3"
+  },
+  {
+   "id": "N5",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "So on the twelfth night, I followed him.",
+   "emotion": "deciding something",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 44.5,
+   "end_s": 51.0,
+   "out": "vo/N5.mp3"
+  },
+  {
+   "id": "N6",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "He stopped at a plaque I had walked past a hundred times.",
+   "emotion": "hushed",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 52.5,
+   "end_s": 59.0,
+   "out": "vo/N6.mp3"
+  },
+  {
+   "id": "D4",
+   "speaker": "MEERA",
+   "kind": "dialogue",
+   "text": "That's my sister.",
+   "emotion": "barely a breath",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 68.5,
+   "end_s": 71.0,
+   "out": "vo/D4.mp3"
+  },
+  {
+   "id": "N7",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "My sister delivered food on this street. A year ago a truck came off the flyover.",
+   "emotion": "steady, holding it together",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 71.5,
+   "end_s": 77.0,
+   "out": "vo/N7.mp3"
+  },
+  {
+   "id": "D5",
+   "speaker": "SOLDIER",
+   "kind": "dialogue",
+   "text": "I was the truck. They said it wasn't my fault. They were right. I still buy her tea.",
+   "emotion": "tired, honest, no self-pity",
+   "voice_id": "a8527bea01f84bf7a23ba420ee9d3957",
+   "start_s": 79.0,
+   "end_s": 86.0,
+   "out": "vo/D5.mp3"
+  },
+  {
+   "id": "D6",
+   "speaker": "MEERA",
+   "kind": "dialogue",
+   "text": "Then stop leaving it to go cold.",
+   "emotion": "firm, not cruel",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 91.0,
+   "end_s": 96.0,
+   "out": "vo/D6.mp3"
+  },
+  {
+   "id": "N8",
+   "speaker": "MEERA",
+   "kind": "narrator",
+   "text": "Now we drink both.",
+   "emotion": "warm, small, final",
+   "voice_id": "f0abc2198b8740b7a4ed65b0c754f36e",
+   "start_s": 99.0,
+   "end_s": 104.0,
+   "out": "vo/N8.mp3"
+  }
+ ]
+}
